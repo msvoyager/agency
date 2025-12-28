@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import "tailwindcss";
+
+/* removed invalid @custom-variant; define custom variants in Tailwind config or use normal .dark selectors */
+
+@custom-variant dark (&:where(.dark, .dark *));
+*{
+  font-family: "Lexend", sans-serif;
+  font-weight: 500;
+}
+
+@theme {
+  --color-primary: #5044E5;
+}
